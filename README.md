@@ -2,7 +2,7 @@
 
 A thread-safe, in-memory rate limiting library in Java, implementing the Token Bucket algorithm. Built to understand and demonstrate the concurrency patterns used in production API Gateways.
 
-> **Why I built this:** At Airtel, I implemented token bucket rate limiting at our API Gateway to protect 8+ downstream microservices from traffic bursts. This project is me isolating that pattern — understanding it deeply enough to build it from scratch, test it under concurrency, and reason about how to extend it to a distributed system.
+> **Why I built this:** Rate limiting is a core pattern in distributed systems and API design. This project is me understanding it deeply enough to build it from scratch, test it under concurrency, and reason about how to extend it to a distributed system.
 
 ---
 
@@ -288,11 +288,11 @@ Rate limiting looks simple until you implement it correctly under concurrency. T
 - **Refill semantics** — continuous time-based refill vs fixed-interval reset, and why they behave differently under burst traffic
 - **Distributed consistency** — why in-process locking is insufficient across instances, and why you need atomic server-side scripts in Redis
 
-These are the same questions I reason about when designing rate limiting at the API Gateway layer at Airtel.
+These are the same questions you need to reason about when designing rate limiting at the API Gateway layer in production systems.
 
 ---
 
 ## Author
 
-**Diptesh Kumar** — Senior Software Engineer, Bharti Airtel
-[krdiptesh@gmail.com](mailto:krdiptesh@gmail.com) · [LinkedIn](https://linkedin.com/in/krdiptesh)
+**Yash Verma**
+[verma.yash23.yv@gmail.com](mailto:verma.yash23.yv@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yash-verma-9243a7193/)
